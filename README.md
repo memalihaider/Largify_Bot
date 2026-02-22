@@ -28,7 +28,7 @@ nano .env
 
 Fill in:
 - `PORTAL_WEBHOOK_URL` — Your Largify portal URL + `/api/whatsapp/webhook`  
-  Example: `https://app.largify.net/api/whatsapp/webhook`
+  Example: `https://largifysolutions.com/api/whatsapp/webhook`
 - `API_KEY` — A random secret string. Must match the API Key in portal's Marketing → Settings → WhatsApp Bot
 - `PORT` — Port to run on (default: 3001)
 
